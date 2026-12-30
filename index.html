@@ -261,7 +261,7 @@ const CAL={
 };
 
 let plants=[],events=[],lamp=null,okP=true,okE=true,undo=null,openId=null,openTab='cura',calMonth=new Date().getMonth();
-const VER='30.12.2026, 02:34';
+const VER='30.12.2026, 09:25';
 
 /* ---------- dati: locale + archivio privato GitHub (stesso collegamento di Pool Guy) ---------- */
 const LK='angolo-zen-data',GK='poolguy-gh',RP='bonsai/';
@@ -565,7 +565,7 @@ async function doImport(){
 }
 
 /* ---------- impostazioni, notifiche, aggiornamenti ---------- */
-const CHANGES=[["30.12.2026, 02:34", "Messaggio più chiaro quando su un dispositivo l'archivio non è ancora collegato."], ["30.12.2026, 02:32", "Prima versione installabile: Oggi, piante, schede di cura, diario, foto nell'archivio, calendario, lampada, notifiche e aggiornamenti automatici."]];
+const CHANGES=[["30.12.2026, 09:25", "Nuovo indirizzo tutto suo, separato da Pool Guy: ora è un'app a parte con la sua icona."], ["30.12.2026, 02:34", "Messaggio più chiaro quando su un dispositivo l'archivio non è ancora collegato."], ["30.12.2026, 02:32", "Prima versione installabile: Oggi, piante, schede di cura, diario, foto nell'archivio, calendario, lampada, notifiche e aggiornamenti automatici."]];
 function openSettings(){
  const c=ghCfg(),perm=('Notification' in window)?Notification.permission:'unsupported';
  openId=null;
